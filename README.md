@@ -1,20 +1,21 @@
-# Hi, I'm Hoehandle327! 👋
+# Hi, I'm Jeremiah! 👋
 
-Welcome to my learning portfolio. I'm new to coding and excited to build projects and grow my skills.
+Welcome to my learning portfolio. I'm new to coding and excited to build projects and grow my skills.(I have been dabbling with tutorials for several years)I want to take on a more serious commitment.
 
 ## 🎯 Current Focus
 
 - **HTML & CSS** - Building responsive, styled web pages
 - **JavaScript** - Learning interactivity and logic
-- **Python** - Dabbling with scripting and data basics
+- **Python** - Interested in scripting and data basics
 
 ## 📚 Projects
 
 I'll be adding learning projects here as I progress. Check back soon!
 
-| Project | Description | Status |
-|---------|-------------|--------|
-| Coming Soon | More projects on the way | 🚧 |
+
+| Carpet Layout App|
+|The intended function is to receive consumer inputs and generate a "cut" diagram showing where on a carpet roll each piece will be sourced|
+|I am leaning heavily on Gemini to write code and instruct me while building something I hope to retain as a lead generating asset|
 
 ## 🌱 Learning Journey
 
